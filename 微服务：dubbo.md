@@ -22,3 +22,7 @@
 6、日志跟踪
 * 可通过加入filter和透传参数，在调用链上传播traceid
 * 日志汇总到elastic后，能够以traceid拎出调用日志
+
+7、配置中心
+* 实例多了后，靠property文件优点繁琐，可考虑引入一些配置组件，类似springcloud config，作统一管理
+* 但是，引入多一个config server，出问题时又得多一层排查，不如本地文件来的直接
