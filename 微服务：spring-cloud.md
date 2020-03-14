@@ -6,4 +6,8 @@
 * e注重可用性ap，z注重一致性c
 * e以p2p结构为主，见1；zk以主从结构为主
 
+3、和netflix的龌龊
+* zuul的不及时更新，导致自研gateway
+* 后续版本，springcloud的netflix套件只留了个eureka
+
 ![简单架构图](SC-1.png)
