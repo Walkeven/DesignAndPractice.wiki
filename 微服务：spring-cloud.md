@@ -9,5 +9,6 @@
 3、和netflix的龌龊
 * zuul的不及时更新，导致自研gateway
 * 后续版本，springcloud的netflix套件只留了个eureka
+* freign变成了openfreign
 
 ![简单架构图](SC-1.png)
