@@ -10,6 +10,7 @@
 * zuul的不及时更新，导致自研gateway
 * 后续版本，springcloud的netflix套件只留了个eureka
 * freign变成了openfreign
+* 自研的circuit breaker替换了hystrix
 
 4、和各大云厂商的集成
 * 直接配置化使用az、aws、ali上面的一些组件，本身就剩个springboot了
