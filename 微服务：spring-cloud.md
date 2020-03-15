@@ -11,4 +11,8 @@
 * 后续版本，springcloud的netflix套件只留了个eureka
 * freign变成了openfreign
 
+4、和各大云厂商的集成
+* 直接配置化使用az、aws、ali上面的一些组件，本身就剩个springboot了
+* 有点serverless的味道
+
 ![简单架构图](SC-1.png)
