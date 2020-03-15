@@ -8,7 +8,7 @@
 
 3、和netflix的龌龊
 * zuul的不及时更新，导致自研gateway
-* 后续版本，springcloud的netflix套件只留了个eureka
+* 后续版本，springcloud的netflix套件只留了个eureka。现在搞了个springcloud zk，估摸以后eureka也换掉
 * freign变成了openfreign
 * 自研的circuit breaker替换了hystrix
 
