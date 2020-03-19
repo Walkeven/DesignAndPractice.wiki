@@ -1,2 +1,5 @@
 1、Sequence IO和random access的考虑
 * 利用了os cache的顺序磁盘读写，未必就比内存的随机读写慢。基于发展的观点，disk越来越快，ssd越来越廉价
+
+2、stream的一些概念，和spark很像
+* source、sink
