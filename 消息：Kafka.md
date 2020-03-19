@@ -7,3 +7,4 @@
 3、通过使用offset以及不同partition绑定不同consumer，保证分区内消息的顺序性
 * 保证每个group只消费一次
 * 流计算里的exactly once
+* offset在分区内unique
