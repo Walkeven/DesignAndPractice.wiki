@@ -8,3 +8,6 @@
 * 保证每个group只消费一次
 * 流计算里的exactly once
 * offset在分区内unique
+
+4、每个分区的follower通过消费leader的消息，完成replication
+* 内外统一方式，类似eureka集群
